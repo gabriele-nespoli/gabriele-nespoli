@@ -25,7 +25,7 @@ NLP/LLMs: `BERT` `LLM-based classification` `NLI` `few-shot` `OpenAI API`
 - **Minimum wages & misallocation** — empirical analysis on Italian labor market; presentation-ready figures and robustness checks.  
 
 ### 🎓 Education
-- **MSc, Economic & Social Sciences — Bocconi University** (2024–2026, expected Dec 2026)  
+- **MSc, Economic & Social Sciences — Bocconi University** (2024–2026, expected Mar 2027)  
 - **BSc, Economic & Social Sciences — Bocconi University** (2021–2024) — Thesis on minimum wages (supervisor: Tito Boeri)  
 - **Exchange — Aarhus University** (Spring 2024): Game Theory, International Trade, Finance, Sociology  
 
