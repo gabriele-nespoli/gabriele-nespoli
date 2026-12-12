@@ -39,6 +39,7 @@ Italian (native) • English (C1, IELTS 8.0) • French (B1)
 
 ### 📬 Contact
 - Email: gnespoli@fas.harvard.edu  
+- Website: [gabriele-nespoli.github.io](https://gabriele-nespoli.github.io/)
 - LinkedIn: https://www.linkedin.com/in/gabrielenespoli
 
 
